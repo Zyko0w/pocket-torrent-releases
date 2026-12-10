@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-0.5.3-7C3AED">
+  <img alt="Version" src="https://img.shields.io/badge/version-0.6.0-7C3AED">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white">
   <img alt="Mises à jour signées" src="https://img.shields.io/badge/mises%20%C3%A0%20jour-sign%C3%A9es-2EA043">
 </p>
@@ -42,6 +42,9 @@ Ce dépôt contient les versions publiées : installateurs signés et fichiers d
 - Trackers privés : trackers de secours utilisés dans l'ordre du `.torrent`.
 - Liens magnet copiés proposés à l'ajout au retour sur la fenêtre.
 - Partage avec ratio et durée maximum.
+- Création de torrents à partir d'un fichier ou d'un dossier, partagés aussitôt : lien magnet à copier et
+  fichier `.torrent` à enregistrer (public ou privé, trackers au choix). Les fichiers d'origine ne sont jamais
+  effacés par l'application.
 
 ### 🛡️ Confidentialité
 - Liaison stricte à l'interface du VPN, avec arrêt immédiat en cas de coupure et reprise automatique.
@@ -71,6 +74,20 @@ Ce dépôt contient les versions publiées : installateurs signés et fichiers d
 - Ouverture automatique du port sur le routeur (UPnP, NAT-PMP).
 
 ## Historique des versions
+
+### Nouveautés de la 0.6.0
+
+- Création de torrents : bouton « Créer » dans la zone d'ajout, à partir d'un fichier ou d'un dossier. Le torrent
+  est partagé tout de suite ; son lien magnet se copie et son fichier `.torrent` s'enregistre (public ou privé,
+  trackers au choix). Tes fichiers restent où ils sont : l'application ne les déplace ni ne les efface jamais.
+- « Enregistrer le fichier .torrent… » dans le menu ⋯ de chaque torrent.
+- Envoi en ligne plus rapide : le zip est préparé sans compression (à la vitesse d'une copie), et les envois vers
+  storage.to et VikingFile partent en plusieurs morceaux à la fois. Durée et débit de chaque envoi dans le journal.
+- Interface plus légère : les barres de progression n'occupent plus le processeur, même avec beaucoup de
+  téléchargements en cours.
+- Correctifs : une clé d'API d'hébergeur personnalisé n'est plus transmise à un autre site en cas de redirection ;
+  un torrent dont le déplacement vers le dossier final est refusé ne reste plus affiché incomplet.
+- Moteur torrent, Tauri et dépendances mis à jour : failles connues corrigées.
 
 ### Nouveautés de la 0.5.3
 
